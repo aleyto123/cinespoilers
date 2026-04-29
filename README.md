@@ -15,4 +15,11 @@
 ### 🔹 RELACIONADO :
 ![Imagen 2.2](docs/im3.png)
 
+### 🔹 reviews en json :
+![Imagen 2.2](docs/im6.png)
 
+### 🔹 agregar nueva review :
+![Imagen 2.2](docs/im7.png)
+
+### 🔹 rest de viewr:
+![Imagen 2.2](docs/im8.png)

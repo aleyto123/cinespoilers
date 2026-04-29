@@ -44,6 +44,7 @@ INSTALLED_APPS = [
 
     # Apps Locales
     'apps.movies',
+    'apps.reviews',
 ]
 
 MIDDLEWARE = [
